@@ -15,6 +15,7 @@ Tämä on harjoitustyön etusivu
 * Slack: Ossihytonen / Github: Ossihytonen
 * Versionumero 0.1
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
+* [](http://rogerdudler.github.io/git-guide/)
 
 
 
