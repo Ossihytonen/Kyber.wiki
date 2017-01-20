@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](http://fi.disney.wikia.com/wiki/Nalle_Puh?file=Nalle_Puh.png)
+![](http://fi.disney.wikia.com/wiki/Tiedosto:Nalle_Puh.png)
 
 
 ### Tiedot
