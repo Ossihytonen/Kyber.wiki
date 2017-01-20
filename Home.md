@@ -7,14 +7,14 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](http://fi.disney.wikia.com/wiki/Tiedosto:Nalle_Puh.png)
+![](http://static5.comicvine.com/uploads/scale_small/0/77/292486-140470-winnie-the-pooh.jpg)
 
 
 ### Tiedot
 
 * Slack: Ossihytonen / Github: Ossihytonen
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
 
