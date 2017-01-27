@@ -26,7 +26,7 @@
 ### Vaatimusmäärittelyn toimittaja
 
 ## Asiakastarina
-
+Opiskelija on suorittanut suurimman osan pintopisteistä ja valmistuminen alkaa olemaan ajankohtainen. Opiskelija etsii yrityksen, joka haluaa opiskelijan tekevän heille opinnäytetyön.
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 * [Asiakas1](Asiakas-1)
 * [Asiakas2](Asiakas-2)
