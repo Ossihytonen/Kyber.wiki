@@ -28,6 +28,9 @@
 ## Asiakastarina
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+* [Asiakas1](Asiakas-1)
+* [Asiakas2](Asiakas-2)
+* [Hakkeri](Hakkeri)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
