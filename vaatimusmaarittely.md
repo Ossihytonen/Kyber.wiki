@@ -62,7 +62,7 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+* [Käyttötapaus](Kayttotapaus1)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
