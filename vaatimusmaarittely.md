@@ -62,7 +62,7 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-* [Käyttötapaus](Kayttotapaus1)
+* [Arvioinnin sähköistäminen](Kayttotapaus1)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
