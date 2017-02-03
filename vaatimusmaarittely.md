@@ -34,6 +34,9 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 * [Asiakas1](Asiakas-1)
 * [Asiakas2](Asiakas-2)
 * [Hakkeri](Hakkeri)
+* [Ohjaajat](Ohjaajat)
+* [Karo Saharinen](Karo)
+* [Oppilaitos](Oppilaitos)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
