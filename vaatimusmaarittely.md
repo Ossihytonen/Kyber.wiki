@@ -22,8 +22,10 @@
 ### Palvelukuvaus
 
 ### Vaatimusmäärittelytyön tilaaja
+Vaatimusmäärittelyn tilaa Karo Saharinen.
 
 ### Vaatimusmäärittelyn toimittaja
+Vaatimusmäärittelyn toimittaa Ossi Hytönen.
 
 ## Asiakastarina
 Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa olemaan ajankohtainen. Opiskelija etsii yrityksen, joka haluaa opiskelijan tekevän heille opinnäytetyön. Opinnäytetyön arviointi siirtyy ohjelman käsiin, joka lähettää arviointilomakkeet.
