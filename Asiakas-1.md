@@ -3,5 +3,5 @@
 
 Opiskelija joka haluaa valmistua ajallaan koulutuksesta ja o todennäköisesti neljännen vuoden opiskelija. Opiskelijalla on motivaatiota tehdä parhaansa opinnäytetyön suhteen.
 
--Ahkera koulussa
--Haluaa tehdä parhaansa
+*-Ahkera koulussa
+*-Haluaa tehdä parhaansa
