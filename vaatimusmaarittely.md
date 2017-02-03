@@ -44,7 +44,7 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 
 ## Asiakaspolku (Customer Journey)
 
-![](https://i.imgur.com/tVoOUHV.png)
+![](https://i.imgur.com/7M5cAD7.png)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
