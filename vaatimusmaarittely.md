@@ -20,6 +20,7 @@
 ## Johdatus
 
 ### Palvelukuvaus
+Palveluna toimii sähköinen opinäytetyön arviointilomake järjestelmä, joka lähettää automaattisesti arviointilomakkee ja vastaanottaa ne.
 
 ### Vaatimusmäärittelytyön tilaaja
 Vaatimusmäärittelyn tilaa Karo Saharinen.
