@@ -31,9 +31,9 @@ Vaatimusmäärittelyn toimittaa Ossi Hytönen.
 ## Asiakastarina
 Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa olemaan ajankohtainen. Opiskelija etsii yrityksen, joka haluaa opiskelijan tekevän heille opinnäytetyön. Opinnäytetyön arviointi siirtyy ohjelman käsiin, joka lähettää arviointilomakkeet.
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-* [Asiakas1](Asiakas-1)
-* [Asiakas2](Asiakas-2)
-* [Hakkeri](Hakkeri)
+* [Profiili: Anssi Autio](Asiakas-1)
+* [Profiili: Jaakko Java](Asiakas-2)
+* [Profiili: Helena Kuula](Hakkeri)
 * [Ohjaajat](Ohjaajat)
 * [Karo Saharinen](Karo)
 * [Oppilaitos](Oppilaitos)
