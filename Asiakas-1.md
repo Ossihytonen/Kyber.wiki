@@ -1,3 +1,7 @@
 # Asiakas 1
 ![](https://i.imgur.com/aDNVAlz.png)
-Asiakas joka haluaa valmistua ajallaan koulutuksesta ja o todennäköisesti neljännen vuoden opiskelija. Asiakkaalla on motivaatiota tehdä parhaansa opinnäytetyön suhteen.
+
+Opiskelija joka haluaa valmistua ajallaan koulutuksesta ja o todennäköisesti neljännen vuoden opiskelija. Opiskelijalla on motivaatiota tehdä parhaansa opinnäytetyön suhteen.
+
+-Ahkera koulussa
+-Haluaa tehdä parhaansa
