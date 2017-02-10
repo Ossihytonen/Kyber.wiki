@@ -6,3 +6,4 @@ opiskelija on valmistumassa, mutta hän ei halua nähdä vaivaa valmistumisensa 
 * Laiska koulun suhteen
 * Todella hyvä koodaamaan
 * Käyttänyt koneita pienestä pitäen
+* Haluaa päästä käsiksi ohjelmaan
