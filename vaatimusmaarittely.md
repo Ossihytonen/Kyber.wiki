@@ -34,6 +34,8 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 * [Profiili: Anssi Autio](Profiili1_Anssi_Autio)
 * [Profiili: Jaakko Java](Profiili2_Jaakko_Java)
 * [Profiili: Helena Kuula](Profiili3_Helena_Kuula)
+* [Profiili: Paavo Pekkarinen](Profiili4_Paavo_Pekkarinen)
+* [Profiili: Hannu Huhtala](Profiili5_Hannu_Huhtala)
 * [Ohjaajat](Ohjaajat)
 * [Karo Saharinen](Karo)
 * [Oppilaitos](Oppilaitos)
