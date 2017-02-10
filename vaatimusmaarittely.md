@@ -64,6 +64,16 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 | GENREQ008 | Ohjelman tulee lähettää vain arvioijille arviointi kaavake | Tietoturva | Koodaaja | 
 | GENREQ009 | Ohjelmaa pitää pystyä ylläpitämään helposti | Tekninen | Koodaaja | 
 | GENREQ010 | Palvelua pitää pystyä käyttää etänä | Tekninen | Koodaaja | 
+| REQ00x | Palvelua pitää pystyä käyttämään etäältä | Käytettävyys | koodaaja | 
+| REQ00x | Palvelulla tulee olla yksinkertainen ja helppo käyttää | Käytettävyys | Koodaaja | 
+| REQ00x | Palvelua tulee pystyä käyttämään Linux, windows ja OS käyttöjärjestelmillä | Käytettävyys | Koodaaja | 
+| REQ001 | Palvelussa tulee olla salattu yhteys | Tietoturva | Koodaaja | 
+| REQ002 | Ulkopuoliset eivät voi päästä käsiksi arviointitulokseen | Tietoturva | Koodaaja | 
+| REQ003 | Opiskelijan arviointi tietoja ei saa päästä vuotamaan ulkopuolisille | Tietoturva | Koodaaja |
+| REQ00x | Palvelu ei saa kaatua kesken kaiken | Luotettavuus | koodaaja | 
+| REQ00x | Palvelun tulee pysyä pystyssä vaikka siinä olisi enemmän käyttäjiä | Suorituskyky | Koodaaja | 
+| REQ00x | Palvelun vaste ajat tulee olla pienet | Suorituskyky | Koodaaja | 
+| REQ00x | Palvelu ei saa rasittaa selainta liikaa | Suorituskyky | Koodaaja |
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
@@ -99,8 +109,6 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Palvelu ei saa kaatua kesken kaiken | Luotettavuus | koodaaja | 
-| REQ00x |  | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
 
 
 ### Tietoturva?
@@ -121,8 +129,6 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 | REQ00x | Palvelua pitää pystyä käyttämään etäältä | Käytettävyys | koodaaja | 
 | REQ00x | Palvelulla tulee olla yksinkertainen ja helppo käyttää | Käytettävyys | Koodaaja | 
 | REQ00x | Palvelua tulee pystyä käyttämään Linux, windows ja OS käyttöjärjestelmillä | Käytettävyys | Koodaaja | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 
 ## Palvelu MockUp-prototyyppi
