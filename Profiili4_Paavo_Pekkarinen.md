@@ -1,5 +1,5 @@
 # Paavo Pekkarinen
-![](https://upload.wikimedia.org/wikipedia/commons/c/cc/DrawingPersonalityMan.svg)
+![](https://www.draw.io/?chrome=0&lightbox=1&highlight=0000ff&edit=_blank&layers=1&title=Untitled%20Diagram.xml#RjVNNb4MwDP01XKcSNNZeS9ft0lMPO1YpcUO0JI7SdKX79QvgQFFVaUiA8%2Fz97GRFZdoPz12zQwE6YwvRZsUmYyzPV4v465DbgLwtXgdAeiXIaAL26hcIJD95UQLOM8OAqINyc7BGa6EOM4x7j9e52Qn1PKvjEh6Afc31I%2FqlRGhSX%2BVqUnyCkg2lXrJyUBx5%2FS09Xizly1hx6p9BbXiKRY2eGy7wegcV71lRecQwSKatQHfcJtoGv%2B0T7Vi3Bxv%2B48AGhx%2BuL5Aq7usKt8SFMj1Z6yYYHZE8ipofQa%2FHVivU6Hvj1GyxJq%2BNMjJm1%2BoYv7VW7sB9iKIDdDEB2%2B5rFUtV53DYcXvI2bKN74uzMsaQnotOm%2BJbtF0hJ7SBViYv45laAB%2BgfUpDPpIblxbQQPC3aEIO4%2BLRvuYlna%2FT9JcENfdzJ4zTvskx8sR5FIj2dJzG2%2Bvu7lDx%2Fgc%3D)
 
 opiskelija on valmistumassa, ja hänen täytyy tehdä opinnäytetyö valmistuakseen
 
