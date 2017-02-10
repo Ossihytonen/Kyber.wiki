@@ -52,12 +52,16 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
+| GENREQ001 | Palvelulla pitää olla selkeä ja helppokäyttöinen ulkoasu | Toteutus | Koodaaja | 
+| GENREQ002 | Palveluun tulee päästä kaikilla yleisillä selaimilla | Toteutus | Koodaaja | 
+| GENREQ003 | Palvelussa tulee olla salattu yhteys | Tekninen | Koodaaja | 
+| GENREQ004 | Palveluan pittää voida skaalautua hetkellisesti useammalle henkilölle  | Skaalaatuvuus | Ylläpitäjä ja koodaaja | 
+| GENREQ005 | Palvelun tulee toimia mobiililaittella | Tekninen | Koodaaja | 
+| GENREQ006 | Palvelusta saatuja tuloksia ei voi muuttaa jälkeenpäin | Tekninen | Koodaaja | 
+| GENREQ007 | Ohjelman tulee varmistaa, että se tavoittaa oikean henkilön | Tietoturva | Koodaaja | 
+| GENREQ008 | Ohjelman tulee lähettää vain arvioijille arviointi kaavake | Tietoturva | Koodaaja | 
+| GENREQ009 | Ohjelmaa pitää pystyä ylläpitämään helposti | Tekninen | Koodaaja | 
+| GENREQ010 | Palvelua pitää pystyä käyttää etänä | Tekninen | Koodaaja | 
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
