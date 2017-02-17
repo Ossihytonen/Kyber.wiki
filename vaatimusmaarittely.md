@@ -135,7 +135,7 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 
 [linkki prototyyppiin](https://www.fluidui.com/editor/live/livePreview/cF9hc2FPeXBMTWJSN0RKdjg4VG5lTWViQ2dTYnFjNGk0bA==)
 
-![](http://imgur.com/VGB7eE6)
+![](http://i.imgur.com/VGB7eE6.jpg)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
