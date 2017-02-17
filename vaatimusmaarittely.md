@@ -133,7 +133,7 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 
 ## Palvelu MockUp-prototyyppi
 
-
+[linkki prototyyppiin](https://www.fluidui.com/editor/live/livePreview/cF9hc2FPeXBMTWJSN0RKdjg4VG5lTWViQ2dTYnFjNGk0bA==)
 
 ![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
 
