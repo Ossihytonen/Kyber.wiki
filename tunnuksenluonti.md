@@ -4,7 +4,7 @@ Käyttäjä pystyy kirjautumaan palveluun saamallaan tunnuksella ja nimellään
 
 ## Kuva
 
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Actor%20ja%20case.png)
+![](http://i.imgur.com/yQg3NNU.png)
 
 
 
