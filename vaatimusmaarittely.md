@@ -51,10 +51,6 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 ## Touchpoint
 ![](http://i.imgur.com/iF3udPC.png)
 
-## Use Case
-
-### käyttötapaukset
-
 * [Tunnuksen luonti](tunnuksenluonti)
 * [Arvioinnin keskeytys](arvioinninkeskeytys)
 
@@ -88,7 +84,8 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-* [Arvioinnin sähköistäminen](Kayttotapaus1)
+* [Tunnuksen luonti](tunnuksenluonti)
+* [Arvioinnin keskeytys](arvioinninkeskeytys)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
