@@ -96,7 +96,7 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 
-### Suorituskyky? (Performance)
+### Suorituskyky (Performance)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
@@ -104,14 +104,14 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 | REQ00x | Palvelun vaste ajat tulee olla pienet | Suorituskyky | Koodaaja | 
 | REQ00x | Palvelu ei saa rasittaa selainta liikaa | Suorituskyky | Koodaaja | 
 
-### Luotettavuus?
+### Luotettavuus
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Palvelu ei saa kaatua kesken kaiken | Luotettavuus | koodaaja | 
 
 
-### Tietoturva?
+### Tietoturva
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
