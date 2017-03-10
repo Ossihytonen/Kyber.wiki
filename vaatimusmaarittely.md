@@ -164,16 +164,16 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 | Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
 |:-:|:-:|:-:|:-:|
 | 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| 1.4.201x [Ominaisuus 2]() | | |
+| 15.4.201x [Ominaisuus 3]() | | |
+| 5.5.201x [Ominaisuus 4]() | | |
 
 
 # Palvelun/ohjelmiston arkkitehtuuri 
 
 ### Yleinen sijoittelunäkymä (Deployment diagram )
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![]()
 
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
@@ -192,7 +192,7 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 
 ER-kaavio
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![]()
 
 
 # Testauksen vaatimukset (Testing requirements)
@@ -209,10 +209,6 @@ ER-kaavio
 
 
 
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
 
 
 
