@@ -48,6 +48,8 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 
 ![](https://i.imgur.com/7M5cAD7.png)
 
+## Touchpoint
+![](http://i.imgur.com/iF3udPC.png)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
