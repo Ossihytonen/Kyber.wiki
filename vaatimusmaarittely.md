@@ -55,6 +55,9 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 
 ### käyttötapaukset
 
+* [Tunnuksen luonti](tunnuksenluonti)
+* [Arvioinnin keskeytys](arvioinninkeskeytys)
+
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
