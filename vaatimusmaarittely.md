@@ -51,6 +51,11 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 ## Touchpoint
 ![](http://i.imgur.com/iF3udPC.png)
 
+## Use Case
+
+### käyttötapaukset
+
+
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 
