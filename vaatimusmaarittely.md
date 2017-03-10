@@ -86,11 +86,11 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Järjestelmän pitää musituttaa jos arviota ei ole palautettu | muistutus | Koodaaja | 
+| REQ002 | ylläpidon pitää pystyä muokkaamaan tietoja palveluun | tietojen hallinta | Koodaaja | 
+| REQ003 | Arviointilomakkeessa pitää pystyä palaamaan edelliselle sivulle | käytettävyys | Koodaaja | 
+| REQ004 | Arviointi pitää pystyä kesteyttämään ja sitä pitää pystyä jatkaa myöhemmin | Toiminnallisuus | Koodaaja | 
+| REQ005 | Järjestelmän pitää kysyä käyttäjen sähköpostiosoite jos arviointi jätetään kesken | Toiminnallisuus | Koodaaja | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
