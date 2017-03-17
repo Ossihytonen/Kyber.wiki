@@ -50,10 +50,9 @@ Käyttäjä voi keskeyttää arviointiprosessin ja jatkaa sitä myöhemmin
 
 
 ###  Aikataulu
-
 | Status | |
 |:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+| Hyväksytty | 17.3.2016 |
 
 
 
