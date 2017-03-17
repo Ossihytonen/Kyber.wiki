@@ -158,9 +158,9 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 
 | Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
 |:-:|:-:|:-:|:-:|
-| 1.5.2016 [Ominaisuus 1](ominaisuus1) | | Tärkeä |
-| 10.5.2016 [Ominaisuus 2](ominaisuus2) | | Tärkeä |
-| 15.5.2016 [Ominaisuus 3](ominaisuus3) | | Tärkeä |
+| 1.5.2016 [Ominaisuus 1](ominaisuus1) | Ominaisuus | Ossi Hytönen | Tärkeä
+| 10.5.2016 [Ominaisuus 2](ominaisuus2) | Ominaisuus | Ossi Hytönen | Tärkeä
+| 15.5.2016 [Ominaisuus 3](ominaisuus3) | Ominaisuus | Ossi Hytönen | Tärkeä
 
 
 # Palvelun/ohjelmiston arkkitehtuuri 
