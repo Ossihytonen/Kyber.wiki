@@ -53,7 +53,7 @@ Kun arviointilomake on tehty avautuu näkymä, josta pystyy lähettämään arvi
 
 | Status | |
 |:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+| Hyväksytty | - |
 
 
 
