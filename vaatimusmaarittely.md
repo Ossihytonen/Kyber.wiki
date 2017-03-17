@@ -3,7 +3,7 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina](#Asiakastarina)
+* [Asiakastarina](##Asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](#Sidosryhmät-ja-profiilikuvaukset)
 * [Sidosryhmäkuva](#Sidosryhmäkuva)
 * [Asiakaspolku](#Asiakaspolku)
