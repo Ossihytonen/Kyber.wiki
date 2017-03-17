@@ -152,20 +152,15 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 | [Ominaisuus 1 - Arvioinni keskeyttäminen](ominaisuus1) | | |
 | [Ominaisuus 2 - Muistutusviesti](ominausuus2) | | |
 | [Ominaisuus 3 - Arviointilomakkeen lähetys](ominaisuus3) | | |
-| [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
 
 
 ## Julkaisun suunnitelma
 
 | Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
 |:-:|:-:|:-:|:-:|
-| 1.5.2016 [Ominaisuus 1](ominaisuus1) | | |
-| 10.5.2016 [Ominaisuus 2](ominaisuus2) | | |
-| 15.5.2016 [Ominaisuus 3](ominaisuus3) | | |
+| 1.5.2016 [Ominaisuus 1](ominaisuus1) | | Tärkeä |
+| 10.5.2016 [Ominaisuus 2](ominaisuus2) | | Tärkeä |
+| 15.5.2016 [Ominaisuus 3](ominaisuus3) | | Tärkeä |
 
 
 # Palvelun/ohjelmiston arkkitehtuuri 
