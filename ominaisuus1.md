@@ -20,7 +20,7 @@ Käyttäjä voi keskeyttää arviointiprosessin ja jatkaa sitä myöhemmin
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](http://i.imgur.com/WSGdxuq.png&disposition=attachment)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
