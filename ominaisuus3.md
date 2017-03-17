@@ -21,7 +21,7 @@ Kun arviointilomake on tehty avautuu näkymä, josta pystyy lähettämään arvi
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](http://i.imgur.com/cEI58CU.png)
+![](http://i.imgur.com/51aOZiZ.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
