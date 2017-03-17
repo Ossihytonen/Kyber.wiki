@@ -163,10 +163,9 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 
 | Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
 |:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2]() | | |
-| 15.4.201x [Ominaisuus 3]() | | |
-| 5.5.201x [Ominaisuus 4]() | | |
+| 1.5.2016 [Ominaisuus 1](ominaisuus1) | | |
+| 10.5.2016 [Ominaisuus 2](ominaisuus2) | | |
+| 15.5.2016 [Ominaisuus 3](ominaisuus3) | | |
 
 
 # Palvelun/ohjelmiston arkkitehtuuri 
