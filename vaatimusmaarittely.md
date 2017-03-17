@@ -10,7 +10,7 @@
 * [Yleinen käyttötapaus](vaatimusmaarittely#yleiset-käyttötapaukset-general-use-cases)
 * [Yleiset toiminnalliset vaatimukset](vaatimusmaarittely#tuotteen-yleisiä-vaatimuksia-ja-rajoituksia-general-requirements-and-restrictions)
 * [Yleiset ei-toiminnalliset vaatimukset](vaatimusmaarittely#palveluun-liittyvät-ei-toiminnalliset-vaatimukset-non-functional-requirements)
-* [Palvelu MockUp](#Palvelu-MockUp)
+* [Palvelu MockUp](vaatimusmaarittely#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](#Tärkeimmät-ominaisuudet)
 * [Julkaisun suunnitelma](#Julkaisun-suunnitelma)
 * [Palvelun/ohjelmiston arkkitehtuuri](#Palvelun/ohjelmiston-arkkitehtuuri)
