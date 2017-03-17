@@ -21,7 +21,7 @@ Jos arviointia ei ole suoritettu loppuun tettyyn päivämäärään mennessä l�
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](http://i.imgur.com/cEI58CU.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
