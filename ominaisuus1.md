@@ -9,7 +9,7 @@ Käyttäjä voi keskeyttää arviointiprosessin ja jatkaa sitä myöhemmin
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-* [Use Case 1]()
+* [Use Case 1](arvioinninkeskeytys)
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
