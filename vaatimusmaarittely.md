@@ -9,7 +9,7 @@
 * [Asiakaspolku](#Asiakaspolku)
 * [Yleinen käyttötapaus](#Yleinen-käyttötapaus)
 * [Yleiset toiminnalliset vaatimukset](#Yleiset-toiminnalliset-vaatimukset)
-* [Yleiset ei-toiminnalliset vaatimukset](#Yleiset ei-toiminnalliset vaatimukset)
+* [Yleiset ei-toiminnalliset vaatimukset](#Yleiset-ei--toiminnalliset-vaatimukset)
 * [Palvelu MockUp](#Palvelu-MockUp)
 * [Tärkeimmät ominaisuudet](#Tärkeimmät-ominaisuudet)
 * [Julkaisun suunnitelma](#Julkaisun-suunnitelma)
