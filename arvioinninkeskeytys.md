@@ -8,7 +8,7 @@ Käyttäjä pystyy Keskeyttämaan arvioinnin
 
 
 
-###Laatija	Ossi Hytönen
+### Laatija	Ossi Hytönen
 
   * 17.3.2017 / V 1.01.2
   * Prosessi: Arvioinni keskeyttäminen
