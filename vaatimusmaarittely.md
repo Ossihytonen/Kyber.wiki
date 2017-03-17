@@ -150,8 +150,8 @@ Opiskelija on suorittanut suurimman osan opintopisteistä ja valmistuminen alkaa
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
 | [Ominaisuus 1 - Arvioinni keskeyttäminen](ominaisuus1) | | |
-| [Ominaisuus 2](ominausuus2) | | |
-| [Ominaisuus 3](ominaisuus3) | | |
+| [Ominaisuus 2 - Muistutusviesti](ominausuus2) | | |
+| [Ominaisuus 3 - Arviointilomakkeen lähetys](ominaisuus3) | | |
 | [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
