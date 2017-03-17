@@ -7,7 +7,7 @@
 * [Sidosryhmät ja profiilikuvaukset](vaatimusmaarittely#sidosryhmät-stakeholders-ja-profiilikuvaukset-profile-descriptions)
 * [Sidosryhmäkuva](vaatimusmaarittely#sidosryhmäkuva-stakeholder-map)
 * [Asiakaspolku](vaatimusmaarittely#asiakaspolku-customer-journey)
-* [Yleinen käyttötapaus](#Yleinen-käyttötapaus)
+* [Yleinen käyttötapaus](vaatimusmaarittely#yleiset-käyttötapaukset-general-use-cases)
 * [Yleiset toiminnalliset vaatimukset](#Yleiset-toiminnalliset-vaatimukset)
 * [Yleiset ei-toiminnalliset vaatimukset](#Yleiset-ei--toiminnalliset-vaatimukset)
 * [Palvelu MockUp](#Palvelu-MockUp)
