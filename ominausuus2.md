@@ -50,10 +50,9 @@ Jos arviointia ei ole suoritettu loppuun tettyyn päivämäärään mennessä l�
 
 
 ###  Aikataulu
-
 | Status | |
 |:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+| Hyväksytty | 17.3.2016 |
 
 
 
