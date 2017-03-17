@@ -4,8 +4,7 @@ Käyttäjä pystyy Keskeyttämaan arvioinnin
 
 ## Kuva
 
-![](http://i.imgur.com/yQg3NNU.png)
-
+![](http://i.imgur.com/Z5Btijf.png)
 
 
 
