@@ -6,7 +6,7 @@
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 28.04.2017 - Osis - testitapaus luotu
 
 ### Testitapauksen kuvaus
 
